@@ -279,6 +279,7 @@
 - [Art. 269.](art-269.md)
 - [Art. 270.](art-270.md)
 - [Art. 270-bis.](art-270-bis.md)
+- [Art. 270-ter.](art-270-ter.md)
 - [Art. 271.](art-271.md)
 - [Art. 272.](art-272.md)
 - [Art. 273.](art-273.md)
