@@ -723,7 +723,6 @@
 - [Art. 699.](art-699.md)
 - [Art. 700.](art-700.md)
 - [Art. 701.](art-701.md)
-- [Art. 702.](art-702.md)
 - [Art. 703.](art-703.md)
 - [Art. 704.](art-704.md)
 - [Art. 705.](art-705.md)
