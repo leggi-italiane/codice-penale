@@ -629,7 +629,7 @@
 - [Art. 609-bis.](art-609-bis.md)
 - [Art. 609-ter.](art-609-ter.md)
 - [Art. 609-quater.](art-609-quater.md)
-- [Art. 690-quinquies.](art-609-quinquies.md)
+- [Art. 609-quinquies](art-609-quinquies.md)
 - [Art. 609-sexies.](art-609-sexies.md)
 - [Art. 609-septies.](art-609-septies.md)
 - [Art. 609-octies.](art-609-octies.md)
