@@ -346,6 +346,7 @@
 - [Art. 335-bis.](art-335-bis.md)
 - [Art. 336.](art-336.md)
 - [Art. 337.](art-337.md)
+- [Art. 337-bis.](art-337-bis.md)
 - [Art. 338.](art-338.md)
 - [Art. 339.](art-339.md)
 - [Art. 340.](art-340.md)
