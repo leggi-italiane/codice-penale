@@ -651,6 +651,7 @@
 - [Art. 646.](art-646.md)
 - [Art. 647.](art-647.md)
 - [Art. 648.](art-648.md)
+- [Art. 648-bis.](art-648-bis.md)
 - [Art. 649.](art-649.md)
 - [Art. 650.](art-650.md)
 - [Art. 651.](art-651.md)
