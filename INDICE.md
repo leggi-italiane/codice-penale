@@ -289,6 +289,7 @@
 - [Art. 278.](art-278.md)
 - [Art. 279.](art-279.md)
 - [Art. 280.](art-280.md)
+- [Art. 280-bis.](art-280-bis.md)
 - [Art. 283.](art-283.md)
 - [Art. 284.](art-284.md)
 - [Art. 285.](art-285.md)
