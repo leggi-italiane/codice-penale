@@ -423,6 +423,7 @@
 - [Art. 421.](art-421.md)
 - [Art. 422.](art-422.md)
 - [Art. 423.](art-423.md)
+- [Art. 423-bis.](art-423-bis.md)
 - [Art. 424.](art-424.md)
 - [Art. 425.](art-425.md)
 - [Art. 426.](art-426.md)
