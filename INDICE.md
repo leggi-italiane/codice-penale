@@ -106,7 +106,6 @@
 - [Art. 97.](art-097.md)
 - [Art. 98.](art-098.md)
 - [Art. 99.](art-099.md)
-- [Art. 100.](art-100.md)
 - [Art. 101.](art-101.md)
 - [Art. 102.](art-102.md)
 - [Art. 103.](art-103.md)
