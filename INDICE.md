@@ -211,7 +211,6 @@
 - [Art. 201.](art-201.md)
 - [Art. 202.](art-202.md)
 - [Art. 203.](art-203.md)
-- [Art. 204.](art-204.md)
 - [Art. 205.](art-205.md)
 - [Art. 206.](art-206.md)
 - [Art. 207.](art-207.md)
