@@ -217,6 +217,7 @@
 - [Art. 209.](art-209.md)
 - [Art. 210.](art-210.md)
 - [Art. 211.](art-211.md)
+- [Art. 211-bis.](art-211-bis.md)
 - [Art. 212.](art-212.md)
 - [Art. 213.](art-213.md)
 - [Art. 214.](art-214.md)
