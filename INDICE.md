@@ -292,6 +292,7 @@
 - [Art. 288.](art-288.md)
 - [Art. 289.](art-289.md)
 - [Art. 290.](art-290.md)
+- [Art. 290-bis.](art-290-bis.md)
 - [Art. 291.](art-291.md)
 - [Art. 292.](art-292.md)
 - [Art. 293.](art-293.md)
