@@ -295,6 +295,7 @@
 - [Art. 290-bis.](art-290-bis.md)
 - [Art. 291.](art-291.md)
 - [Art. 292.](art-292.md)
+- [Art. 292-bis.](art-292-bis.md)
 - [Art. 293.](art-293.md)
 - [Art. 294.](art-294.md)
 - [Art. 295.](art-295.md)
