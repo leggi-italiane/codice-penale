@@ -498,6 +498,7 @@
 - [Art. 499.](art-499.md)
 - [Art. 500.](art-500.md)
 - [Art. 501.](art-501.md)
+- [Art. 501-bis.](art-501-bis.md)
 - [Art. 502.](art-502.md)
 - [Art. 503.](art-503.md)
 - [Art. 504.](art-504.md)
