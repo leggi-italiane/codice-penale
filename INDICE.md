@@ -684,7 +684,7 @@
 - [Art. 642.](art-642.md)
 - [Art. 643.](art-643.md)
 - [Art. 644.](art-644.md)
-- [Art. 644-bis.](art-644-bis.md)
+- [Art. 644-ter.](art-644-ter.md)
 - [Art. 645.](art-645.md)
 - [Art. 646.](art-646.md)
 - [Art. 647.](art-647.md)
