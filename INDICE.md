@@ -151,7 +151,6 @@
 - [Art. 137.](art-137.md)
 - [Art. 138.](art-138.md)
 - [Art. 139.](art-139.md)
-- [Art. 140.](art-140.md)
 - [Art. 145.](art-145.md)
 - [Art. 146.](art-146.md)
 - [Art. 147.](art-147.md)
