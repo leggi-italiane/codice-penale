@@ -425,7 +425,6 @@
 - [Art. 417.](art-417.md)
 - [Art. 418.](art-418.md)
 - [Art. 419.](art-419.md)
-- [Art. 420.](art-420.md)
 - [Art. 421.](art-421.md)
 - [Art. 422.](art-422.md)
 - [Art. 423.](art-423.md)
