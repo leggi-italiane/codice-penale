@@ -397,6 +397,7 @@
 - [Art. 382.](art-382.md)
 - [Art. 383.](art-383.md)
 - [Art. 384.](art-384.md)
+- [Art. 384-bis.](art-384-bis.md)
 - [Art. 385.](art-385.md)
 - [Art. 386.](art-386.md)
 - [Art. 387.](art-387.md)
