@@ -521,6 +521,7 @@
 - [Art. 515.](art-515.md)
 - [Art. 516.](art-516.md)
 - [Art. 517.](art-517.md)
+- [Art. 517-bis.](art-517-bis.md)
 - [Art. 518.](art-518.md)
 - [Codice Penale-art. 519](art-519.md)
 - [Codice Penale-art. 520](art-520.md)
