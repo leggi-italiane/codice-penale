@@ -13,3 +13,5 @@ In ogni altro caso il giudice puo' respingere con ordinanza la domanda di oblazi
 La domanda puo' essere riproposta sino all'inizio della discussione finale del dibattimento di primo grado.
 
 Il pagamento delle somme indicate nella prima parte del presente articolo estingue il reato.
+
+In caso di modifica dell'originaria imputazione, qualora per questa non fosse possibile l'oblazione, l'imputato e' rimesso in termini per chiedere la medesima, sempre che sia consentita.
