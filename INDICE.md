@@ -516,6 +516,7 @@
 - [Art. 496.](art-496.md)
 - [Art. 497.](art-497.md)
 - [Art. 497-bis.](art-497-bis.md)
+- [Art. 497-ter.](art-497-ter.md)
 - [Art. 498.](art-498.md)
 - [Art. 499.](art-499.md)
 - [Art. 500.](art-500.md)
