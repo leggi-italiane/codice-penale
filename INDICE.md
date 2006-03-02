@@ -631,6 +631,7 @@
 - [Art. 600-bis.](art-600-bis.md)
 - [Art. 600-ter.](art-600-ter.md)
 - [Art. 600-quater.](art-600-quater.md)
+- [Art. 600-quater.1](art-600-quater.1.md)
 - [Art. 600-quinquies.](art-600-quinquies.md)
 - [Art. 600-sexies.](art-600-sexies.md)
 - [Art. 600-septies.](art-600-septies.md)
