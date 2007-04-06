@@ -606,6 +606,7 @@
 - [Art. 583.](art-583.md)
 - [Art. 583-bis.](art-583-bis.md)
 - [Art. 583-ter.](art-583-ter.md)
+- [Art. 583-quater.](art-583-quater.md)
 - [Art. 584.](art-584.md)
 - [Art. 585.](art-585.md)
 - [Art. 586.](art-586.md)
