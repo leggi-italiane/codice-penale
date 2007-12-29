@@ -707,6 +707,7 @@
 - [Art. 648.](art-648.md)
 - [Art. 648-bis.](art-648-bis.md)
 - [Art. 648-ter.](art-648-ter.md)
+- [Art. 648-quater.](art-648-quater.md)
 - [Art. 649.](art-649.md)
 - [Art. 650.](art-650.md)
 - [Art. 651.](art-651.md)
