@@ -654,6 +654,7 @@
 - [Art. 610.](art-610.md)
 - [Art. 611.](art-611.md)
 - [Art. 612.](art-612.md)
+- [Art. 612-bis.](art-612-bis.md)
 - [Art. 613.](art-613.md)
 - [Art. 614.](art-614.md)
 - [Art. 615.](art-615.md)
