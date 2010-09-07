@@ -362,6 +362,7 @@
 - [Art. 351.](art-351.md)
 - [Art. 352.](art-352.md)
 - [Art. 353.](art-353.md)
+- [Art. 353-bis.](art-353-bis.md)
 - [Art. 354.](art-354.md)
 - [Art. 355.](art-355.md)
 - [Art. 356.](art-356.md)
