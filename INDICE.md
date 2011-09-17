@@ -650,6 +650,8 @@
 - [Art. 602-bis.](art-602-bis.md)
 - [Art. 602-ter.](art-602-ter.md)
 - [Art. 603.](art-603.md)
+- [Art. 603-bis.](art-603-bis.md)
+- [Art. 603-ter.](art-603-ter.md)
 - [Art. 604.](art-604.md)
 - [Art. 605.](art-605.md)
 - [Art. 606.](art-606.md)
