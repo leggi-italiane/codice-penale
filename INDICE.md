@@ -354,6 +354,7 @@
 - [Art. 341-bis](art-341-bis.md)
 - [Art. 342.](art-342.md)
 - [Art. 343.](art-343.md)
+- [Art. 343-bis.](art-343-bis.md)
 - [Art. 345.](art-345.md)
 - [Art. 346.](art-346.md)
 - [Art. 346-bis.](art-346-bis.md)
