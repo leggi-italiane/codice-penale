@@ -4,7 +4,7 @@
 
 La condanna o l'applicazione della pena su richiesta delle parti ai sensi dell'articolo 444 del codice di procedura penale per alcuno dei delitti previsti dagli articoli 609-bis, 609-ter, 609-quater, 609-quinquies, 609-octies e 609-undecies comporta:
 
-1) la perdita della potesta' del genitore, quando la qualita' di genitore e' elemento costitutivo o circostanza aggravante del reato;
+1) la perdita della responsabilita' genitoriale, quando la qualita' di genitore e' elemento costitutivo o circostanza aggravante del reato;
 
 2) l'interdizione perpetua da qualsiasi ufficio attinente alla tutela, alla curatela e all'amministrazione di sostegno;
 
@@ -14,7 +14,7 @@ La condanna o l'applicazione della pena su richiesta delle parti ai sensi dell'a
 
 5) la sospensione dall'esercizio di una professione o di un'arte.
 
-La condanna o l'applicazione della pena su richiesta delle parti a norma dell'articolo 444 del codice di procedura penale, per alcuno dei delitti previsti dagli articoli 609-bis, 609-ter , 609-octies e 609-undecies, se commessi nei confronti di persona che non ha compiuto gli anni diciotto, 609-quater e 609-quinquies, comporta in ogni caso l'interdizione perpetua da qualunque incarico nelle scuole di ogni ordine e grado nonche' da ogni ufficio o servizio in istituzioni o in altre strutture pubbliche o private frequentate prevalentemente da minori.
+La condanna o l'applicazione della pena su richiesta delle parti a norma dell'articolo 444 del codice di procedura penale, per alcuno dei delitti previsti dagli articoli 609-bis, 609-ter, 609-octies e 609-undecies, se commessi nei confronti di persona che non ha compiuto gli anni diciotto, 609-quater e 609-quinquies, comporta in ogni caso l'interdizione perpetua da qualunque incarico nelle scuole di ogni ordine e grado nonche' da ogni ufficio o servizio in istituzioni o in altre strutture pubbliche o private frequentate prevalentemente da minori.
 
 La condanna per i delitti previsti dall'articolo 600-bis, secondo comma, dall'articolo 609-bis, nelle ipotesi aggravate di cui all'articolo 609-ter, dagli articoli 609-quater, 609-quinquies e 609-octies, nelle ipotesi aggravate di cui al terzo comma del medesimo articolo, comporta, dopo l'esecuzione della pena e per una durata minima di un anno, l'applicazione delle seguenti misure di sicurezza personali:
 

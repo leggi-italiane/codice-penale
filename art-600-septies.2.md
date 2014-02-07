@@ -4,7 +4,7 @@
 
 Alla condanna o all'applicazione della pena su richiesta delle parti a norma dell'articolo 444 del codice di procedura penale per i delitti previsti dalla presente sezione e per il delitto di cui all'articolo 414-bis del presente codice conseguono:
 
-1) la perdita della potesta' genitoriale, quando la qualita' di genitore e' prevista quale circostanza aggravante del reato;
+1) la perdita della responsabilita' genitoriale, quando la qualita' di genitore e' prevista quale circostanza aggravante del reato;
 
 2) l'interdizione perpetua da qualsiasi ufficio attinente alla tutela, alla curatela o all'amministrazione di sostegno;
 

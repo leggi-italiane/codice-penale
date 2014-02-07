@@ -10,7 +10,7 @@ La pena e' aumentata di un terzo quando le pratiche di cui al primo e al secondo
 
 La condanna ovvero l'applicazione della pena su richiesta delle parti a norma dell'articolo 444 del codice di procedura penale per il reato di cui al presente articolo comporta, qualora il fatto sia commesso dal genitore o dal tutore, rispettivamente:
 
-1) la decadenza dall'esercizio della potesta' del genitore;
+1) la decadenza dall'esercizio della responsabilita' genitoriale;
 
 2) l'interdizione perpetua da qualsiasi ufficio attinente alla tutela, alla curatela e all'amministrazione di sostegno.
 
