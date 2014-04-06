@@ -673,6 +673,7 @@
 - [Art. 609-nonies.](art-609-novies.md)
 - [Art. 609-decies.](art-609-decies.md)
 - [Art. 609-undecies.](art-609-undecies.md)
+- [Art. 609-duodecies.](art-609-duodecies.md)
 - [Art. 610.](art-610.md)
 - [Art. 611.](art-611.md)
 - [Art. 612.](art-612.md)
