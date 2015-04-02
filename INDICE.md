@@ -142,6 +142,7 @@
 - [Art. 129.](art-129.md)
 - [Art. 130.](art-130.md)
 - [Art. 131.](art-131.md)
+- [Art. 131-bis.](art-131-bis.md)
 - [Art. 132.](art-132.md)
 - [Art. 133.](art-133.md)
 - [Art. 133-bis.](art-133-bis.md)
