@@ -456,6 +456,7 @@
 - [Art. 431.](art-431.md)
 - [Art. 432.](art-432.md)
 - [Art. 433.](art-433.md)
+- [Art. 433-bis](art-433-bis.md)
 - [Art. 434.](art-434.md)
 - [Art. 435.](art-435.md)
 - [Art. 436.](art-436.md)
