@@ -6,4 +6,4 @@ Salvo che il fatto costituisca piu' grave reato, chiunque commette un fatto dire
 
 Se dal fatto deriva la distruzione, il deterioramento, la cancellazione, l'alterazione o la soppressione delle informazioni, dei dati o dei programmi informatici, la pena e' della reclusione da tre a otto anni.
 
-Se ricorre la circostanza di cui al numero 1) del secondo comma dell'articolo 635 ovvero se il fatto e' commesso con abuso della qualita' di operatore del sistema, la pena e' aumentata.
+Se il fatto e' commesso con violenza alla persona o con minaccia ovvero con abuso della qualita' di operatore del sistema, la pena e' aumentata.
