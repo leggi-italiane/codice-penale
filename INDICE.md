@@ -683,6 +683,8 @@
 - [Art. 602-quater.](art-602-quater.md)
 - [Art. 603.](art-603.md)
 - [Art. 603-bis.](art-603-bis.md)
+- [Art. 603-bis.1](art-603-bis.1.md)
+- [Art. 603-bis.2](art-603-bis.2.md)
 - [Art. 603-ter.](art-603-ter.md)
 - [Art. 604.](art-604.md)
 - [Art. 605.](art-605.md)
