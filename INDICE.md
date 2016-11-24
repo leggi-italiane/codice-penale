@@ -509,6 +509,7 @@
 - [Art. 464.](art-464.md)
 - [Art. 465.](art-465.md)
 - [Art. 466.](art-466.md)
+- [Art. 466-bis](art-466-bis.md)
 - [Art. 467.](art-467.md)
 - [Art. 468.](art-468.md)
 - [Art. 469.](art-469.md)
