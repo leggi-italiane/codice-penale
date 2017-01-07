@@ -679,6 +679,7 @@
 - [Art. 600-septies.2.](art-600-septies.2.md)
 - [Art. 600-octies.](art-600-octies.md)
 - [Art. 601.](art-601.md)
+- [Art. 601-bis.](art-601-bis.md)
 - [Art. 602.](art-602.md)
 - [Art. 602-ter.](art-602-ter.md)
 - [Art. 602-quater.](art-602-quater.md)
