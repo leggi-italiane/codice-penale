@@ -636,6 +636,7 @@
 - [Art. 573.](art-573.md)
 - [Art. 574.](art-574.md)
 - [Art. 574-bis.](art-574-bis.md)
+- [Art. 574-ter.](art-574-ter.md)
 - [Art. 575.](art-575.md)
 - [Art. 576.](art-576.md)
 - [Art. 577.](art-577.md)
