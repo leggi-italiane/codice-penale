@@ -661,6 +661,7 @@
 - [Art. 590-ter.](art-590-ter.md)
 - [Art. 590-quater.](art-590-quater.md)
 - [Art. 590-quinquies.](art-590-quinquies.md)
+- [Art. 590-sexies.](art-590-sexies.md)
 - [Art. 591.](art-591.md)
 - [Art. 593.](art-593.md)
 - [Art. 595.](art-595.md)
