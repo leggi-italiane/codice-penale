@@ -712,6 +712,8 @@
 - [Art. 612.](art-612.md)
 - [Art. 612-bis.](art-612-bis.md)
 - [Art. 613.](art-613.md)
+- [Art. 613-bis.](art-613-bis.md)
+- [Art. 613-ter.](art-613-ter.md)
 - [Art. 614.](art-614.md)
 - [Art. 615.](art-615.md)
 - [Art. 615-bis.](art-615-bis.md)
