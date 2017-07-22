@@ -360,6 +360,7 @@
 - [Art. 337-bis.](art-337-bis.md)
 - [Art. 338.](art-338.md)
 - [Art. 339.](art-339.md)
+- [Art. 339-bis.](art-339-bis.md)
 - [Art. 340.](art-340.md)
 - [Art. 341-bis](art-341-bis.md)
 - [Art. 342.](art-342.md)
