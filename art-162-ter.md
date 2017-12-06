@@ -7,3 +7,5 @@ Nei casi di procedibilita' a querela soggetta a remissione, il giudice dichiara 
 Quando dimostra di non aver potuto adempiere, per fatto a lui non addebitabile, entro il termine di cui al primo comma, l'imputato puo' chiedere al giudice la fissazione di un ulteriore termine, non superiore a sei mesi, per provvedere al pagamento, anche in forma rateale, di quanto dovuto a titolo di risarcimento; in tal caso il giudice, se accoglie la richiesta, ordina la sospensione del processo e fissa la successiva udienza alla scadenza del termine stabilito e comunque non oltre novanta giorni dalla predetta scadenza, imponendo specifiche prescrizioni. Durante la sospensione del processo, il corso della prescrizione resta sospeso. Si applica l'articolo 240, secondo comma.
 
 Il giudice dichiara l'estinzione del reato, di cui al primo comma, all'esito positivo delle condotte riparatorie.
+
+Le disposizioni del presente articolo non si applicano nei casi di cui all'articolo 612-bis.
