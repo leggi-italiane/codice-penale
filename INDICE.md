@@ -729,6 +729,7 @@
 - [Art. 617-quater.](art-617-quater.md)
 - [Art. 617-quinquies.](art-617-quinquies.md)
 - [Art. 617-sexies.](art-617-sexies.md)
+- [Art. 617-septies.](art-617-septies.md)
 - [Art. 618.](art-618.md)
 - [Art. 619.](art-619.md)
 - [Art. 620.](art-620.md)
