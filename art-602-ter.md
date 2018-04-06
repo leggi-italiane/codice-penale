@@ -2,7 +2,7 @@
 
 (Circostanze aggravanti).
 
-La pena per i reati previsti dagli articoli 600, 601 e 602 e' aumentata da un terzo alla meta':
+La pena per i reati previsti dagli articoli 600, 601 primo e secondo comma e 602 e' aumentata da un terzo alla meta':
 
 a) se la persona offesa e' minore degli anni diciotto;
 
