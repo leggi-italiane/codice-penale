@@ -812,6 +812,7 @@
 - [Art. 666.](art-666.md)
 - [Art. 668.](art-668.md)
 - [Art. 669.](art-669.md)
+- [Art. 669-bis.](art-669-bis.md)
 - [Art. 672.](art-672.md)
 - [Art. 673.](art-673.md)
 - [Art. 674.](art-674.md)
