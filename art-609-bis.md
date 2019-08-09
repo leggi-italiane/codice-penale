@@ -2,7 +2,7 @@
 
 (Violenza sessuale).
 
-Chiunque, con violenza o minaccia o mediante abuso di autorita', costringe taluno a compiere o subire atti sessuali e' punito con la reclusione da cinque a dieci anni.
+Chiunque, con violenza o minaccia o mediante abuso di autorita', costringe taluno a compiere o subire atti sessuali e' punito con la reclusione da sei a dodici anni.
 
 Alla stessa pena soggiace chi induce taluno a compiere o subire atti sessuali:
 

@@ -2,9 +2,9 @@
 
 (Querela di parte).
 
-I delitti previsti dagli articoli 609-bis, 609-ter e 609-quater sono punibili a querela della persona offesa.
+I delitti previsti dagli articoli 609-bis e 609-ter sono punibili a querela della persona offesa.
 
-Salvo quanto previsto dall'articolo 597, terzo comma, il termine per la proposizione della querela e' di sei mesi.
+Salvo quanto previsto dall'articolo 597, terzo comma, il termine per la proposizione della querela e' di dodici mesi.
 
 La querela proposta e' irrevocabile.
 
@@ -18,4 +18,4 @@ Si procede tuttavia d'ufficio:
 
 4) se il fatto e' connesso con un altro delitto per il quale si deve procedere d'ufficio;
 
-5) se il fatto e' commesso nell'ipotesi di cui all'articolo 609-quater, ultimo comma.
+5) NUMERO ABROGATO DALLA L. 19 LUGLIO 2019, N.69.
