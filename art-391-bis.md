@@ -6,4 +6,6 @@ Chiunque consente a un detenuto, sottoposto alle restrizioni di cui all'articolo
 
 Se il fatto e' commesso da un pubblico ufficiale, da un incaricato di pubblico servizio ovvero da un soggetto che esercita la professione forense si applica la pena della reclusione da tre a sette anni.
 
-La pena prevista dal primo comma si applica anche al detenuto sottoposto alle restrizioni di cui all'articolo 41-bis della legge 26 luglio 1975, n. 354 il quale comunica con altri in elusione delle prescrizioni all'uopo imposte.
+La pena prevista dal primo comma si applica anche al detenuto sottoposto alle restrizioni di cui all'articolo 41-bis della legge 26 luglio 1975, n. 354
+
+, il quale comunica con altri in elusione delle prescrizioni all'uopo imposte.

@@ -2,7 +2,7 @@
 
 (Accesso indebito a dispositivi idonei alla comunicazione da parte di soggetti detenuti).
 
-Fuori dai casi previsti dall'articolo 391-bis, chiunque indebitamente procura a un detenuto un apparecchio telefonico o altro dispositivo idoneo ad effettuare comunicazioni o comunque consente a costui l'uso indebito dei predetti strumenti o introduce in un istituto penitenziario uno dei predetti strumenti al fine renderlo disponibile a una persona detenuta e' punito con la pena della reclusione da uno a quattro anni.
+Fuori dei casi previsti dall'articolo 391-bis, chiunque indebitamente procura a un detenuto un apparecchio telefonico o altro dispositivo idoneo ad effettuare comunicazioni o comunque consente a costui l'uso indebito dei predetti strumenti o introduce in un istituto penitenziario uno dei predetti strumenti al fine di renderlo disponibile a una persona detenuta e' punito con la pena della reclusione da uno a quattro anni.
 
 Si applica la pena della reclusione da due a cinque anni se il fatto e' commesso da un pubblico ufficiale, da un incaricato di pubblico servizio ovvero da un soggetto che esercita la professione forense.
 
