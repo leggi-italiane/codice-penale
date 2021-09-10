@@ -9,3 +9,9 @@ Se l'incendio di cui al primo comma e' cagionato per colpa, la pena e' della rec
 Le pene previste dal primo e dal secondo comma sono aumentate se dall'incendio deriva pericolo per edifici o danno su aree protette.
 
 Le pene previste dal primo e dal secondo comma sono aumentate della meta', se dall'incendio deriva un danno grave, esteso e persistente all'ambiente.
+
+Quando il delitto di cui al primo comma e' commesso con abuso dei poteri o con violazione dei doveri inerenti allo svolgimento di servizi nell'ambito della prevenzione e della lotta attiva contro gli incedi boschivi, si applica la pena della reclusione da sette a dodici anni.
+
+Salvo che ricorra l'aggravante di cui al quinto comma, le pene previste dal presente articolo sono diminuite dalla meta' a due terzi nei confronti di colui che si adopera per evitare che l'attivita' delittuosa venga portata a conseguenze ulteriori, ovvero, prima della dichiarazione di apertura del dibattimento di primo grado, provvede concretamente alla messa in sicurezza e, ove possibile, al ripristino dello stato dei luoghi.
+
+Le pene previste dal presente articolo sono diminuite da un terzo alla meta' nei confronti di colui che aiuta concretamente l'autorita' di polizia o l'autorita' giudiziaria nella ricostruzione del fatto, nell'individuazione degli autori o nella sottrazione di risorse rilevanti per la commissione dei delitti.

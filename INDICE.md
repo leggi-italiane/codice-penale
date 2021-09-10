@@ -465,6 +465,8 @@
 - [Art. 422.](art-422.md)
 - [Art. 423.](art-423.md)
 - [Art. 423-bis.](art-423-bis.md)
+- [Art. 423-ter.](art-423-ter.md)
+- [Art. 423-quater.](art-423-quater.md)
 - [Art. 424.](art-424.md)
 - [Art. 425.](art-425.md)
 - [Art. 426.](art-426.md)
