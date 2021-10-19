@@ -172,6 +172,7 @@
 - [Art. 159.](art-159.md)
 - [Art. 160.](art-160.md)
 - [Art. 161.](art-161.md)
+- [Art. 161-bis](art-161-bis.md)
 - [Art. 162.](art-162.md)
 - [Art. 162-bis.](art-162-bis.md)
 - [Art. 162-ter.](art-162-ter.md)
