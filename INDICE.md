@@ -557,6 +557,7 @@
 - [Art. 493.](art-493.md)
 - [Art. 493-bis.](art-493-bis.md)
 - [Art. 493-ter.](art-493-ter.md)
+- [Art. 493-quater.](art-493-quater.md)
 - [Art. 494.](art-494.md)
 - [Art. 495.](art-495.md)
 - [Art. 495-bis.](art-495-bis.md)
