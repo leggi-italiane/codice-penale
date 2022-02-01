@@ -24,4 +24,6 @@ La pena stabilita dall'articolo 609-bis e' aumentata di un terzo se i fatti ivi 
 
 5-sexies) se il reato e' commesso con violenze gravi o se dal fatto deriva al minore, a causa della reiterazione delle condotte, un pregiudizio grave.
 
+5-septies) se dal fatto deriva pericolo di vita per il minore.
+
 La pena stabilita dall'articolo 609-bis e' aumentata della meta' se i fatti ivi previsti sono commessi nei confronti di persona che non ha compiuto gli anni quattordici. La pena e' raddoppiata se i fatti di cui all'articolo 609-bis sono commessi nei confronti di persona che non ha compiuto gli anni dieci.
