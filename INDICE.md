@@ -480,6 +480,7 @@
 - [Art. 433.](art-433.md)
 - [Art. 433-bis](art-433-bis.md)
 - [Art. 434.](art-434.md)
+- [Art. 434-bis](art-434-bis.md)
 - [Art. 435.](art-435.md)
 - [Art. 436.](art-436.md)
 - [Art. 437.](art-437.md)
