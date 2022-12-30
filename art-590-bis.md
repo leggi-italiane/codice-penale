@@ -23,3 +23,5 @@ Nelle ipotesi di cui ai commi precedenti la pena e' aumentata se il fatto e' com
 Nelle ipotesi di cui ai commi precedenti, qualora l'evento non sia esclusiva conseguenza dell'azione o dell'omissione del colpevole, la pena e' diminuita fino alla meta'.
 
 Nelle ipotesi di cui ai commi precedenti, qualora il conducente cagioni lesioni a piu' persone, si applica la pena che dovrebbe infliggersi per la piu' grave delle violazioni commesse aumentata fino al triplo, ma la pena non puo' superare gli anni sette.
+
+Il delitto e' punibile a querela della persona offesa se non ricorre alcuna delle circostanze aggravanti previste dal presente articolo.

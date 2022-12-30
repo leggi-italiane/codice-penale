@@ -26,6 +26,7 @@
 - [Art. 18.](art-018.md)
 - [Art. 19.](art-019.md)
 - [Art. 20.](art-020.md)
+- [Art. 20-bis.](art-020-bis.md)
 - [Art. 22.](art-022.md)
 - [Art. 23.](art-023.md)
 - [Art. 24.](art-024.md)
