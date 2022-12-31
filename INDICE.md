@@ -795,6 +795,7 @@
 - [Art. 631.](art-631.md)
 - [Art. 632.](art-632.md)
 - [Art. 633.](art-633.md)
+- [Art. 633-bis.](art-633-bis.md)
 - [Art. 634.](art-634.md)
 - [Art. 635.](art-635.md)
 - [Art. 635-bis.](art-635-bis.md)
