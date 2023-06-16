@@ -1,6 +1,6 @@
 ## Art. 270-bis.1
 
-(Circostanze aggravanti e attenuanti).
+(Circostanze aggravanti e attenuanti)
 
 Per i reati commessi per finalita' di terrorismo o di eversione dell'ordine democratico, punibili con pena diversa dall'ergastolo, la pena e' aumentata della meta', salvo che la circostanza sia elemento costitutivo del reato.
 
@@ -11,3 +11,5 @@ Per i delitti commessi per finalita' di terrorismo o di eversione dell'ordine de
 Quando ricorre la circostanza di cui al terzo comma non si applica l'aggravante di cui al primo comma.
 
 Fuori del caso previsto dal quarto comma dell'articolo 56, non e' punibile il colpevole di un delitto commesso per finalita' di terrorismo o di eversione dell'ordine democratico che volontariamente impedisce l'evento e fornisce elementi di prova determinanti per la esatta ricostruzione del fatto e per la individuazione degli eventuali concorrenti.
+
+Per i delitti aggravati dalla circostanza di cui al primo comma si procede sempre d'ufficio.
