@@ -8,4 +8,4 @@ E' punito con la reclusione da due a sei anni e con la multa da euro 10.000 a eu
 
 2) di un ecosistema, della biodiversita', anche agraria, della flora o della fauna.
 
-Quando l'inquinamento e' prodotto in un'area naturale protetta o sottoposta a vincolo paesaggistico, ambientale, storico, artistico, architettonico o archeologico, ovvero in danno di specie animali o vegetali protette, la pena e' aumentata.
+Quando l'inquinamento e' prodotto in un'area naturale protetta o sottoposta a vincolo paesaggistico, ambientale, storico, artistico, architettonico o archeologico, ovvero in danno di specie animali o vegetali protette, la pena e' aumentata da un terzo alla meta'. Nel caso in cui l'inquinamento causi deterioramento, compromissione o distruzione di un habitat all'interno di un'area naturale protetta o sottoposta a vincolo paesaggistico, ambientale, storico, artistico, architettonico o archeologico, la pena e' aumentata da un terzo a due terzi.

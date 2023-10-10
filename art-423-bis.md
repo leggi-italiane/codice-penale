@@ -2,7 +2,7 @@
 
 (Incendio boschivo).
 
-Chiunque, al di fuori dei casi di uso legittimo delle tecniche di controfuoco e di fuoco prescritto, cagiona un incendio su boschi, selve o foreste ovvero su vivai forestali destinati al rimboschimento, propri o altrui, e' punito con la reclusione da sei a dieci anni.
+Chiunque, al di fuori dei casi di uso legittimo delle tecniche di controfuoco e di fuoco prescritto, cagiona un incendio su boschi, selve , foreste o zone di interfaccia urbano-rurale ovvero su vivai forestali destinati al rimboschimento, propri o altrui, e' punito con la reclusione da sei a dieci anni.
 
 Se l'incendio di cui al primo comma e' cagionato per colpa, la pena e' della reclusione da due a cinque anni.
 
