@@ -338,6 +338,7 @@
 - [Art. 312.](art-312.md)
 - [Art. 313.](art-313.md)
 - [Art. 314.](art-314.md)
+- [Art. 314-bis.](art-314-bis.md)
 - [Art. 316.](art-316.md)
 - [Art. 316-bis.](art-316-bis.md)
 - [Art. 316-ter.](art-316-ter.md)
