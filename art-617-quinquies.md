@@ -4,4 +4,6 @@ Detenzione, diffusione e installazione abusiva di apparecchiature e di altri mez
 
 Chiunque, fuori dai casi consentiti dalla legge, al fine di intercettare comunicazioni relative ad un sistema informatico o telematico o intercorrenti tra piu' sistemi, ovvero di impedirle o interromperle, si procura, detiene, produce, riproduce, diffonde, importa, comunica, consegna, mette in altro modo a disposizione di altri o installa apparecchiature, programmi, codici, parole chiave o altri mezzi atti ad intercettare, impedire o interrompere comunicazioni relative ad un sistema informatico o telematico ovvero intercorrenti tra piu' sistemi, e' punito con la reclusione da uno a quattro anni.
 
-La pena e' della reclusione da uno a cinque anni nei casi previsti dal quarto comma dell'articolo 617-quater.
+Quando ricorre taluna delle circostanze di cui all'articolo 617-quater, quarto comma, numero 2), la pena e' della reclusione da due a sei anni.
+
+Quando ricorre taluna delle circostanze di cui all'articolo 617-quater, quarto comma, numero 1), la pena e' della reclusione da tre a otto anni.
