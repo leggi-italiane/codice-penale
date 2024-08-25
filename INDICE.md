@@ -356,7 +356,6 @@
 - [Art. 322-ter.](art-322-ter.md)
 - [Art. 322-ter.1](art-322-ter.1.md)
 - [Art. 322-quater](art-322-quater.md)
-- [Art. 323.](art-323.md)
 - [Art. 323-bis.](art-323-bis.md)
 - [Art. 323-ter.](art-323-ter.md)
 - [Art. 325.](art-325.md)
