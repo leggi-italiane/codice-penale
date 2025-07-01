@@ -647,6 +647,7 @@
 - [Art. 544-quater.](art-544-quater.md)
 - [Art. 544-quinquies.](art-544-quinquies.md)
 - [Art. 544-sexies.](art-544-sexies.md)
+- [Art. 544-septies.](art-544-septies.md)
 - [Codice Penale-art. 545](art-545.md)
 - [Codice Penale-art. 546](art-546.md)
 - [Codice Penale-art. 547](art-547.md)
