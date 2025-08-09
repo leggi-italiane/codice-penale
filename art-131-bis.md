@@ -18,6 +18,8 @@ L'offesa non puo' altresi' essere ritenuta di particolare tenuita' quando si pro
 
 4-bis) per i delitti previsti dalla sezione II del capo III del titolo III della legge 22 aprile 1941 n. 633, salvo che per i delitti di cui all'articolo 171 della medesima legge.
 
+4-ter) per i delitti consumati o tentati previsti dagli articoli 255-ter, 256, commi 1-bis, 3 e 3-bis, 256-bis, e 259 del decreto legislativo 3 aprile 2006, n. 152.
+
 Il comportamento e' abituale nel caso in cui l'autore sia stato dichiarato delinquente abituale, professionale o per tendenza ovvero abbia commesso piu' reati della stessa indole, anche se ciascun fatto, isolatamente considerato, sia di particolare tenuita', nonche' nel caso in cui si tratti di reati che abbiano ad oggetto condotte plurime, abituali e reiterate.
 
 Ai fini della determinazione della pena detentiva prevista nel primo comma non si tiene conto delle circostanze, ad eccezione di quelle per le quali la legge stabilisce una pena di specie diversa da quella ordinaria del reato e di quelle ad effetto speciale. In quest'ultimo caso ai fini dell'applicazione del primo comma non si tiene conto del giudizio di bilanciamento delle circostanze di cui all'articolo 69.

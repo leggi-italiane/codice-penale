@@ -6,6 +6,16 @@ Chiunque, al fine di conseguire un ingiusto profitto, con piu' operazioni e attr
 
 Se si tratta di rifiuti ad alta radioattivita' si applica la pena della reclusione da tre a otto anni.
 
+Le pene previste dai commi che precedono sono aumentate fino alla meta', quando:
+
+a) dal fatto deriva pericolo per la vita o per la incolumita' delle persone ovvero pericolo di compromissione o deterioramento:
+
+1) delle acque o dell'aria, o di porzioni estese o significative del suolo o del sottosuolo;
+
+2) di un ecosistema, della biodiversita', anche agraria, della flora o della fauna;
+
+b) il fatto e' commesso in siti contaminati o potenzialmente contaminati ai sensi dell'articolo 240 o comunque sulle strade di accesso ai predetti siti e relative pertinenze.
+
 Alla condanna conseguono le pene accessorie di cui agli articoli 28, 30, 32-bis e 32-ter, con la limitazione di cui all'articolo 33.
 
 Il giudice, con la sentenza di condanna o con quella emessa ai sensi dell'articolo 444 del codice di procedura penale, ordina il ripristino dello stato dell'ambiente e puo' subordinare la concessione della sospensione condizionale della pena all'eliminazione del danno o del pericolo per l'ambiente.

@@ -2,7 +2,7 @@
 
 (Sospensione del procedimento con messa alla prova dell'imputato).
 
-Nei procedimenti per reati puniti con la sola pena edittale pecuniaria o con la pena edittale detentiva non superiore nel massimo a quattro anni, sola, congiunta o alternativa alla pena pecuniaria, nonche' per i delitti indicati dal comma 2 dell'articolo 550 del codice di procedura penale, l'imputato , anche su proposta del pubblico ministero, puo' chiedere la sospensione del processo con messa alla prova.
+Nei procedimenti per reati puniti con la sola pena edittale pecuniaria o con la pena edittale detentiva non superiore nel massimo a quattro anni, sola, congiunta o alternativa alla pena pecuniaria, nonche' per i delitti indicati dal comma 2 dell'articolo 550 del codice di procedura penale, l'imputato, anche su proposta del pubblico ministero, puo' chiedere la sospensione del processo con messa alla prova.
 
 La messa alla prova comporta la prestazione di condotte volte all'eliminazione delle conseguenze dannose o pericolose derivanti dal reato, nonche', ove possibile, il risarcimento del danno dallo stesso cagionato. Comporta altresi' l'affidamento dell'imputato al servizio sociale, per lo svolgimento di un programma che puo' implicare, tra l'altro, attivita' di volontariato di rilievo sociale, ovvero l'osservanza di prescrizioni relative ai rapporti con il servizio sociale o con una struttura sanitaria, alla dimora, alla liberta' di movimento, al divieto di frequentare determinati locali.
 
