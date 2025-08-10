@@ -6,4 +6,4 @@ Nell'ipotesi di lesioni personali cagionate a un ufficiale o agente di polizia g
 
 Nell'ipotesi di lesioni cagionate al personale esercente una professione sanitaria o socio-sanitaria nell'esercizio o a causa delle funzioni o del servizio, nonche' a chiunque svolga attivita' ausiliarie di cura, assistenza sanitaria o soccorso, funzionali allo svolgimento di dette professioni e servizi di sicurezza complementare in conformita' alla legislazione vigente, nell'esercizio o a causa di tali attivita', si applica la reclusione da due a cinque anni. In caso di lesioni personali gravi o gravissime si applicano le pene di cui al comma primo, secondo periodo.
 
-Le disposizioni del primo comma si applicano anche se uno dei fatti ivi indicati e' commesso in occasione delle manifestazioni sportive nei confronti degli arbitri e degli altri soggetti che assicurano la regolarita' tecnica delle stesse.
+Le disposizioni del primo comma si applicano anche se uno dei fatti ivi indicati e' commesso in occasione di manifestazioni sportive nei confronti degli arbitri o degli altri soggetti che assicurano la regolarita' tecnica delle stesse.
