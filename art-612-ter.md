@@ -10,4 +10,6 @@ La pena e' aumentata se i fatti sono commessi dal coniuge, anche separato o divo
 
 La pena e' aumentata da un terzo alla meta' se i fatti sono commessi in danno di persona in condizione di inferiorita' fisica o psichica o in danno di una donna in stato di gravidanza.
 
+La pena e' aumentata da un terzo a due terzi quando il fatto e' commesso come atto di odio o di discriminazione o di prevaricazione o come atto di controllo o possesso o dominio in quanto donna, o in relazione al rifiuto della donna di instaurare o mantenere un rapporto affettivo o come atto di limitazione delle sue liberta' individuali.
+
 Il delitto e' punito a querela della persona offesa. Il termine per la proposizione della querela e' di sei mesi. La remissione della querela puo' essere soltanto processuale. Si procede tuttavia d'ufficio nei casi di cui al quarto comma, nonche' quando il fatto e' connesso con altro delitto per il quale si deve procedere d'ufficio.

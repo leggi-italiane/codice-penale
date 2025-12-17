@@ -8,4 +8,6 @@ La pena e' aumentata se il fatto e' commesso dal coniuge, anche separato o divor
 
 La pena e' aumentata fino alla meta' se il fatto e' commesso a danno di un minore, di una donna in stato di gravidanza o di una persona con disabilita' di cui all'articolo 3 della legge 5 febbraio 1992, n. 104, ovvero con armi o da persona travisata.
 
+La pena e' aumentata da un terzo a due terzi quando il fatto e' commesso come atto di odio o di discriminazione o di prevaricazione o come atto di controllo o possesso o dominio in quanto donna, o in relazione al rifiuto della donna di instaurare o mantenere un rapporto affettivo o come atto di limitazione delle sue liberta' individuali.
+
 Il delitto e' punito a querela della persona offesa. Il termine per la proposizione della querela e' di sei mesi. La remissione della querela puo' essere soltanto processuale. La querela e' comunque irrevocabile se il fatto e' stato commesso mediante minacce reiterate nei modi di cui all'articolo 612, secondo comma. Si procede tuttavia d'ufficio se il fatto e' commesso nei confronti di un minore o di una persona con disabilita' di cui all'articolo 3 della legge 5 febbraio 1992, n. 104, nonche' quando il fatto e' connesso con altro delitto per il quale si deve procedere d'ufficio.

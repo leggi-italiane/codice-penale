@@ -18,6 +18,8 @@ La pena stabilita dall'articolo 609-bis e' aumentata di un terzo se i fatti ivi 
 
 5-ter) nei confronti di donna in stato di gravidanza;
 
+5-ter.1) come atto di odio o di discriminazione o di prevaricazione o come atto di controllo o possesso o dominio in quanto donna, o in relazione al rifiuto della donna di instaurare o mantenere un rapporto affettivo o come atto di limitazione delle sue liberta' individuali;
+
 5-quater) nei confronti di persona della quale il colpevole sia il coniuge, anche separato o divorziato, ovvero colui che alla stessa persona e' o e' stato legato da relazione affettiva, anche senza convivenza;
 
 5-quinquies) se il reato e' commesso da persona che fa parte di un'associazione per delinquere e al fine di agevolarne l'attivita';

@@ -11,3 +11,5 @@ Detta pena e' diminuita fino alla meta' se da tali lesioni deriva l'accelerament
 Se dai fatti previsti dal primo e dal secondo comma deriva la morte della donna si applica la reclusione da otto a sedici anni; se ne deriva una lesione personale gravissima si applica la reclusione da sei a dodici anni; se la lesione personale e' grave quest'ultima pena e' diminuita.
 
 Le pene stabilite dai commi precedenti sono aumentate se la donna e' minore degli anni diciotto.
+
+Le pene stabilite dai commi precedenti sono aumentate da un terzo alla meta' quando il fatto e' commesso come atto di odio o di discriminazione o di prevaricazione o come atto di controllo o possesso o dominio in quanto donna, o in relazione al rifiuto della donna di instaurare o mantenere un rapporto affettivo o come atto di limitazione delle sue liberta' individuali.
