@@ -807,6 +807,7 @@
 - [Art. 625-bis.](art-625-bis.md)
 - [Art. 626.](art-626.md)
 - [Art. 628.](art-628.md)
+- [Art. 628-bis.](art-628-bis.md)
 - [Art. 629.](art-629.md)
 - [Art. 630.](art-630.md)
 - [Art. 631.](art-631.md)
