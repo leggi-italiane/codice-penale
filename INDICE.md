@@ -709,6 +709,7 @@
 - [Art. 583-quinquies.](art-583-quinquies.md)
 - [Art. 584.](art-584.md)
 - [Art. 585.](art-585.md)
+- [Art. 585-bis.](art-585-bis.md)
 - [Art. 586.](art-586.md)
 - [Art. 586-bis.](art-586-bis.md)
 - [Art. 588.](art-588.md)
