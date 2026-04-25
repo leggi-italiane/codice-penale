@@ -2,7 +2,9 @@
 
 (Rapina aggravata commessa da un gruppo organizzato) .
 
-La pena e' della reclusione da dieci a venticinque anni e della multa da euro 6.000 a euro 9.000 se il fatto di cui all'articolo 628, primo comma, e' commesso in danno di istituti di credito, uffici postali, sportelli automatici, veicoli adibiti al trasporto di valori o locali attrezzati per il deposito e la custodia di valori, da un gruppo organizzato che scorre in armi le campagne o le pubbliche vie ovvero fa uso di dispositivi esplosivi o comunque micidiali, armi, sostanze chimiche o batteriologiche nocive o pericolose, o impiega ogni altra tecnica o metodo per il compimento di atti di violenza o sabotaggio Se l'aggravante di cui al primo comma concorre con una o piu' delle circostanze di cui al terzo comma dell'articolo 628 o con altra fra quelle indicate nell'articolo 61, la pena e' della reclusione da dodici a venticinque anni e della multa da euro 7.000 a euro 9.000.
+La pena e' della reclusione da dieci a venticinque anni e della multa da euro 6.000 a euro 9.000 se il fatto di cui all'articolo 628, primo comma, e' commesso in danno di istituti di credito, uffici postali, sportelli automatici, veicoli adibiti al trasporto di valori o locali attrezzati per il deposito e la custodia di valori, da un gruppo organizzato che scorre in armi le campagne o le pubbliche vie ovvero fa uso di dispositivi esplosivi o comunque micidiali, armi, sostanze chimiche o batteriologiche nocive o pericolose, o impiega ogni altra tecnica o metodo per il compimento di atti di violenza o sabotaggio ..
+
+Se l'aggravante di cui al primo comma concorre con una o piu' delle circostanze di cui al terzo comma dell'articolo 628 o con altra fra quelle indicate nell'articolo 61, la pena e' della reclusione da dodici a venticinque anni e della multa da euro 7.000 a euro 9.000.
 
 Si applica il quinto comma dell'articolo 628.
 
