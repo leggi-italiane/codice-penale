@@ -497,6 +497,7 @@
 - [Art. 435.](art-435.md)
 - [Art. 436.](art-436.md)
 - [Art. 437.](art-437.md)
+- [Art. 437-bis.](art-437-bis.md)
 - [Art. 438.](art-438.md)
 - [Art. 439.](art-439.md)
 - [Art. 440.](art-440.md)
