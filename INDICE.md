@@ -259,6 +259,8 @@
 - [Art. 239.](art-239.md)
 - [Art. 240.](art-240.md)
 - [Art. 240-bis.](art-240-bis.md)
+- [Art. 240-ter.](art-240-ter.md)
+- [Art. 240-quater.](art-240-quater.md)
 - [Art. 241.](art-241.md)
 - [Art. 242.](art-242.md)
 - [Art. 243.](art-243.md)
